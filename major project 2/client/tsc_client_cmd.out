@@ -1,0 +1,8 @@
+src/pages/ContractDetail.tsx(6,40): error TS6133: 'DollarSign' is declared but its value is never read.
+src/pages/Dashboard.tsx(77,9): error TS6133: 'monthlyAverage' is declared but its value is never read.
+src/pages/GovMarketPrices.tsx(3,1): error TS6133: 'useTranslation' is declared but its value is never read.
+src/pages/MarketPrices.tsx(10,3): error TS6133: 'Search' is declared but its value is never read.
+src/pages/MarketPrices.tsx(14,18): error TS6133: 'subDays' is declared but its value is never read.
+src/pages/Transactions.tsx(6,62): error TS6133: 'Search' is declared but its value is never read.
+src/pages/Transactions.tsx(6,70): error TS6133: 'RefreshCw' is declared but its value is never read.
+src/pages/Users.tsx(97,9): error TS6133: 'handleCreateUser' is declared but its value is never read.
